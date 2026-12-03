@@ -1,0 +1,61 @@
+.gitattributes
+  s_1af7d0a2defe69::t_23a779aba6f787 1
+.gitignore
+  s_1af7d0a2defe69::t_23a779aba6f787 224
+README.md
+  s_1af7d0a2defe69::t_dd2ad4a126b317 1-41
+"samples/Inno Setup installer/4ad61a6709298a9688174b71b1f325e78c8c07c71c675b0fc512b622a2892069"
+  s_1af7d0a2defe69::t_e0f952d8985192 1-3
+"samples/Inno Setup installer/7109edaeffddd39b75d170d5465263185cc80103f37f49065709e91ddcecee8d"
+  s_1af7d0a2defe69::t_2094aacaaed3af 1-3
+"samples/Inno Setup installer/b0c6a77d5ec1d5a3bc3981897183af3b19c8c3e71c0a5bd9610f8aa44c12b0c0"
+  s_1af7d0a2defe69::t_f67310be888326 1-3
+"samples/Inno Setup installer/c94bcf11560c6ef709854408b8a3732023dd94494b74c39beb1ec26992349a02"
+  s_1af7d0a2defe69::t_106581186115c7 1-3
+"samples/Inno Setup installer/fae15460133a648caca1a63fd809ef0b042cf82daf73c239fa5ac7b062cb2b16"
+  s_1af7d0a2defe69::t_78a62bbb7af34f 1-3
+"samples/MS Cabinet SFX/0e72ed6d89d9b89690fde8122f46fa851740ef18e850d98d45e56f85a6682994"
+  s_1af7d0a2defe69::t_91c09fe474dc0a 1-3
+"samples/MS Cabinet SFX/6b3e4c51c6c0e5f68c8a72b497445af3dbf976394cbb62aa23569065c28deeb6"
+  s_1af7d0a2defe69::t_12f9430a6c6899 1-3
+"samples/MS Cabinet SFX/8162b2d665ca52884507ede19549e99939ce4ea4a638c537fa653539819138c8"
+  s_1af7d0a2defe69::t_e1a60824bb9c3f 1-3
+"samples/MS Cabinet SFX/c05a019ce69c2e6973e464f381c2b0b618ad9b135ca5275b052febf64c9f9257"
+  s_1af7d0a2defe69::t_1d92c5aa3ec936 1-3
+samples/NSIS/129cf866b949af4ae315aa84e4a83ebd872c9af08fbbc34f450b5625bc84e0d1
+  s_1af7d0a2defe69::t_07b16a05d5f22a 1-3
+samples/NSIS/550321da5b10c472bc719bca2c0df74b240f80eff828079eb5253598fe112ae3
+  s_1af7d0a2defe69::t_bf70fe63b64770 1-3
+samples/NSIS/e0974903ee7bfc6be6985ab7a45fd4541304763f806be10b2ccab0f8cdad0cfa
+  s_1af7d0a2defe69::t_9fb9a7c7429952 1-3
+samples/NSIS/e2ccb3c0d23f0d04ee8057f5ce3861eea952fb20694c1656c9805b1d4cd922ff
+  s_1af7d0a2defe69::t_3ce11180315fc8 1-3
+samples/NSIS/ec82b92da65ca6fdb2d3df25dfbcd7f2bb716e4fe63a079e8e5e396e91fa5e29
+  s_1af7d0a2defe69::t_082364730d0f31 1-3
+samples/UPX/0e9597c417ae58fea8e478720a36cfaacbaa3d0ccb91131774fafcaee389acc0
+  s_1af7d0a2defe69::t_9e7d5bd1003bad 1-3
+samples/UPX/159b4b1c3bdf58d1e28b021eb504c72fd28ff45c6017e6df90647014a2148f93
+  s_1af7d0a2defe69::t_88c5bafb07e74f 1-3
+samples/UPX/3b15545f3edf7f2c714a32c7ee2bedd9823fee7d23a20e15f2e29cd2fee25323
+  s_1af7d0a2defe69::t_e7338d56a5b5f0 1-3
+samples/UPX/aab27bd5547d35dc159288f3b5b8760f21b0cfec86e8f0032b49dd0410f232bc
+  s_1af7d0a2defe69::t_3f53fdbad6aaa7 1-3
+samples/UPX/f16a81fbca22272598fda0fa8d38b1b8ce7b495db403eaa092c185d1f1fcbe33
+  s_1af7d0a2defe69::t_13465e40122e93 1-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "13df40da385f3dcb02c5744c35f84b0b3e9887b3",
+  "prompts": {},
+  "sessions": {
+    "s_1af7d0a2defe69": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2539959b-0af1-482b-867a-5d9d245c0e0b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "nluo <nluo@paloaltonetworks.com>"
+    }
+  }
+}
