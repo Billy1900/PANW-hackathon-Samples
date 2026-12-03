@@ -1,0 +1,31 @@
+.gitattributes
+  s_1af7d0a2defe69::t_b88e523e4db855 1
+Q2_samples/samples.zip
+  s_1af7d0a2defe69::t_bcf275a16a5f79 2-3
+Q1_samples/benign_samples.zip
+  s_1af7d0a2defe69::t_2d8c7181996cf7 2-3
+Q1_samples/malicious_samples.zip
+  s_1af7d0a2defe69::t_c241caa9c164c1 2-3
+Q1_samples/readme.md
+  s_1af7d0a2defe69::t_d6e45ce0641812 1
+Q2_samples/README.md
+  s_1af7d0a2defe69::t_f97cd40338014d 1-41
+README.md
+  s_1af7d0a2defe69::t_2f2e9517e3b81d 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "ed485f1882836ada4da1b3d195d1fda35947b9fc",
+  "prompts": {},
+  "sessions": {
+    "s_1af7d0a2defe69": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2539959b-0af1-482b-867a-5d9d245c0e0b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "nluo <nluo@paloaltonetworks.com>"
+    }
+  }
+}
